@@ -1,4 +1,15 @@
 {
   "stable": null,
-  "preview": null
+  "preview": {
+    "version": "0.42.1",
+    "platforms": {
+      "windows-i686": {
+        "url": "https://github.com/2573068762yj-bit/big-pcs-releases/releases/download/dev-v0.42.1/PCS-Debug-Studio-win32-setup.exe",
+        "size": 1836678,
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDVLWk5vWWZOaDQ4enN1MW5TYVBKMmVHYkFlOFJURUVEa3dtTTk4VlFwT0UrN0JJUFZFSWkzZTRra1h6TFRtVW1VRzNsR1FuTHBFUUF2YnpVNTdRemY3Y0tEaUh6bXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4MDgyCWZpbGU6UENTLURlYnVnLVN0dWRpby13aW4zMi1zZXR1cC5leGUJdmVyc2lvbjowLjQyLjEKMXB6V1BzYXpVZ1hXY1NRcFVrOVNveW1hdzhCUFU1eGdHeis1Z2FmVUdSb1YzOWJ0cmFVQ3EwR3lnZkFxRFFXc2lWTldhWUZlMTJUY2lHSUNOcjZZQnc9PQo="
+      }
+    },
+    "pub_date": "2026-12-31T09:08:02Z",
+    "notes": "启动后可直接检查和安装更新，无需 GitHub 账号。"
+  }
 }
